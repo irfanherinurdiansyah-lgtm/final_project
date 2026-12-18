@@ -1,0 +1,6 @@
+[06:07:56] executing notebook
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+notebook ok
+[06:42:40] updating ppt
+wins {'Optuna': 19, 'GridSearchCV': 9, 'tie': 4}
+[06:42:41] FINALIZE DONE
